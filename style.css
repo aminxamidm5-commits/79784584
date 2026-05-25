@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+}
+
+.conteyner{
+    width: 800px;
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.box2{
+    background-color: blue;
+    width: 300px;
+    height: 540px;
+}
+
+.box1{
+    /* background-color: rgb(60, 241, 0); */
+    width: 500px;
+    height: 540px;
+}
+.child1{
+    background-color: green;
+    width: 500px;
+    height: 160px;
+  
+}
+.child2{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.karobka1{
+    /* background-color: red; */
+    width: 350px;
+    height: 250px;
+
+}
+.karobka2{
+    background-color: grey;
+    width: 350px;
+    height: 250px;
+
+}
+.child3{
+    background-color: rgb(128, 26, 26);
+    width: 500px;
+    height: 110px;
+}
+.vnuk1{
+    background-color: pink;
+    height: 350px;
+    height: 100px;
+
+}
+.vnuk2{
+    background-color: rgb(171, 221, 237);
+    width: 350px;
+    height: 140px;
+    margin-top: 10px;
+    
+}
